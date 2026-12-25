@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QuietRise — 常見問題 Support</title>
+<style>
+  :root { color-scheme: light dark; --bg: #f6efe4; --card: #fff; --text: #2b1d14; --accent: #8f5426; --line: #0002; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #1b1512; --card: #2a211c; --text: #f3e9df; --accent: #e8a877; --line: #fff3; } }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, system-ui, sans-serif; line-height: 1.65; background: var(--bg); color: var(--text); max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; overflow-wrap: anywhere; }
+  h1 { font-size: 1.6em; margin: .4em 0; } h2 { font-size: 1.25em; margin: 1.4em 0 .6em; }
+  a { color: var(--accent); }
+  footer { border-top: 1px solid var(--line); margin-top: 2em; padding-top: 1em; font-size: .95em; }
+  nav { display: flex; flex-wrap: wrap; gap: 8px; }
+  button { font: inherit; min-height: 44px; padding: 8px 16px; border: 1px solid var(--accent); border-radius: 22px; background: none; color: var(--accent); cursor: pointer; }
+  button[aria-pressed="true"] { background: var(--accent); color: var(--bg); }
+  details { background: var(--card); border-radius: 14px; margin: 10px 0; padding: 0 16px; }
+  details[open] { padding-bottom: 6px; }
+  summary { cursor: pointer; font-weight: 600; padding: 14px 0; }
+  ul, ol { padding-left: 1.4em; }
+</style>
+</head>
+<body>
+<h1>QuietRise</h1>
+<nav aria-label="Language" hidden>
+  <button type="button" lang="zh-Hant" data-lang="zh-Hant" aria-pressed="false">繁體中文</button>
+  <button type="button" lang="zh-Hans" data-lang="zh-Hans" aria-pressed="false">简体中文</button>
+  <button type="button" lang="en" data-lang="en" aria-pressed="false">English</button>
+</nav>
+<section lang="zh-Hant" data-lang="zh-Hant">
+<h2>常見問題</h2>
+<p><a href="mailto:carylabs.support@gmail.com">carylabs.support@gmail.com</a></p>
+<details>
+<summary>刪掉 App 之後，鬧鐘還是會響，怎麼辦？</summary>
+<p>刪除 App 後，已排好的鬧鐘最多會再響 7 次（下一次之後還會有當次的補響），橫幅上只顯示 <code>com.cary.selah</code>。這是因為 iOS 刪除 App 時，不會清掉 App 已經排好的鬧鐘。想立刻停止，請這樣做：</p>
+<ol>
+<li>從 App Store 重新安裝 QuietRise，打開一次。</li>
+<li>如果 App 問能不能使用鬧鐘，請按「允許」；首頁或鬧鐘設定會出現「偵測到之前留下的鬧鐘？」，按「允許並清除」。</li>
+<li>或到「鬧鐘」頁最下方按「清除所有鬧鐘」。</li>
+</ol>
+<p>清除不需要訂閱或買斷。之後要刪除 App，請先在 App 內關閉鬧鐘。</p>
+</details>
+<details>
+<summary>很久沒打開 App，鬧鐘會一直響嗎？</summary>
+<p>不會。QuietRise 會先排好接下來 7 次鬧鐘，打開 App、或在響鈴時停止鬧鐘，就會自動補滿。很久沒打開時，最後 2 次的標題會提醒你「打開 QuietRise，之後的鬧鐘才會繼續」，之後就不再響。</p>
+</details>
+<details>
+<summary>鬧鐘每分鐘一直響，怎麼停？</summary>
+<p>這是「補響」：主鬧鐘響過後，每分鐘再提醒一次，預設 5 分鐘，沒有貪睡。在鎖定畫面滑動停止或按 ✕，只會停這一次。補響會在以下情況停止：</p>
+<ul>
+<li>讀完今天的經文、寫完 QT（按「開始靈修」會直接進讀經）：當天剩下的補響全部取消。在鬧鐘響之前就先寫完，當天的鬧鐘也不會響。</li>
+<li>在讀經畫面點「今天先跳過」。</li>
+<li>到了你設定的補響時長（5–30 分鐘，在鬧鐘設定裡改）。</li>
+</ul>
+</details>
+<details>
+<summary>可以每天設不同的鬧鐘時間嗎？</summary>
+<p>可以。在「鬧鐘」頁上方選「每天不同時間」，每一天都有自己的開關和時間，例如平日 6:00、週末 7:30，不想響的那天關掉就好。</p>
+<ul>
+<li>點某一天的時間可以調整；「全部設成這個時間」會把它套到所有開著的日子。</li>
+<li>切回「每天同一時間」時，會問你每天要用哪個時間；各天的時間會保留，之後切回來都還在。</li>
+<li>鬧鐘頁和首頁會顯示下一次響鈴是哪一天、幾點。</li>
+<li>「每天」「平日」「週末」可以一次選好要響的日子；每天不同時間時，它只改哪幾天會響，不改各天的時間。</li>
+<li>「鈴聲」頁每個鈴聲下面有一句說明，點一下就能試聽（系統預設的鬧鐘聲由 iPhone 播放，App 裡無法試聽）。</li>
+</ul>
+</details>
+<details>
+<summary>「今天先跳過」和「恩典日」是什麼？</summary>
+<p>今天不方便時，在讀經畫面點「今天先跳過」，當天剩下的補響就會取消，之後照常提醒。每週（週日到週六）第一次跳過是「恩典日」：連續天數不會中斷，也不加一天。同一週第二次跳過，連續天數會重新開始。跳過之後想讀，當天隨時可以回來；寫完 QT 就照常算一天。</p>
+</details>
+<details>
+<summary>QT 一定要寫很多字嗎？</summary>
+<p>不用。「設定 › QT 最少字數」有三檔：輕鬆（中文 10 字或英文 5 個字）、標準（30／15）、深入（50／25）。用自己的話寫就好，重複的字或照抄經文不會計入。</p>
+</details>
+<details>
+<summary>鬧鐘沒有響</summary>
+<ul>
+<li>請確認鬧鐘設定裡的開關是打開的，時間與重複星期正確。</li>
+<li>請確認 iOS「設定 › QuietRise」允許使用鬧鐘。</li>
+<li>請不要在主畫面長按 QuietRise 圖示開啟「需要 Face ID」：開啟後 iOS 不會響 QuietRise 的鬧鐘。想鎖住 App，請用 App 內的「設定 › 隱私」。</li>
+<li>鬧鐘需要訂閱或買斷；試用或訂閱到期後鬧鐘會暫停，其他功能照常使用。</li>
+<li>當天已經寫完 QT 或點了「今天先跳過」，當天的鬧鐘不會響。</li>
+<li>鬧鐘使用 iOS 的 AlarmKit，靜音模式與專注模式下也會響。</li>
+</ul>
+</details>
+<details>
+<summary>Face ID 什麼時候會問？</summary>
+<ul>
+<li>從鬧鐘按「開始靈修」進入時，一定會先確認是你本人（Face ID、Touch ID 或 iPhone 密碼），避免手機鎖著時別人看到日記。</li>
+<li>在「設定 › 隱私」打開「打開 App 時需要 Face ID」後，每次打開 App、或離開超過 10 秒再回來時也會問。這個開關不影響鬧鐘。</li>
+<li>Face ID 由 iOS 比對，App 只知道通過或沒通過。</li>
+</ul>
+</details>
+<details>
+<summary>我的 QT 日記會不見嗎？怎麼備份？</summary>
+<ul>
+<li>日記只存在你的 iPhone 裡，我們看不到。開啟 iCloud 備份時，會隨手機備份一起備份。</li>
+<li>可以在「設定 › 日記備份」匯出純文字或 PDF，自己存到檔案或傳給自己。</li>
+<li><strong>刪除 App 會一起刪掉日記</strong>，刪除前請先匯出。</li>
+</ul>
+</details>
+<details>
+<summary>哪些功能要付費？</summary>
+<p>只有靈修鬧鐘需要訂閱或買斷。讀經、整本聖經、閱讀計畫、寫 QT 與日記、小工具永遠免費。</p>
+</details>
+<details>
+<summary>怎麼免費寫 QT 和日記？</summary>
+<p>寫 QT 和日記完全免費，不需要訂閱或買斷，也不用打開鬧鐘：</p>
+<ol>
+<li>在首頁按「開始靈修」，或在「日記」頁按「寫今天的 QT」。</li>
+<li>讀完今天的經文，按「下一步」。</li>
+<li>寫下你的 QT，按「完成」，就會存進「日記」。</li>
+</ol>
+</details>
+<details>
+<summary>年費和買斷差在哪？</summary>
+<p>兩種解鎖的內容一樣，選一種就好：</p>
+<ul>
+<li><strong>年費訂閱</strong>：新用戶可免費試用 7 天，之後每年自動續訂，可隨時取消。</li>
+<li><strong>買斷</strong>：付一次，一直可用，不會續訂，也沒有免費試用。不適用家庭共享；換手機後在購買頁按「恢復購買」。</li>
+</ul>
+<p>價格以 App 內顯示為準。</p>
+</details>
+<details>
+<summary>已經訂了年費，又買斷，怎麼辦？</summary>
+<p>買斷後鬧鐘會一直可用，但<strong>年費不會自動取消</strong>，App 也不能代你取消。請在 App 的「設定 › 管理訂閱」，或 iPhone「設定 › 你的名字 › 訂閱 › QuietRise」取消，以免重複扣款。</p>
+</details>
+<details>
+<summary>試用結束後會怎樣？</summary>
+<ul>
+<li>沒有取消：試用結束後自動開始年費，鬧鐘照常使用。</li>
+<li>試用結束前至少 24 小時取消：不會收費。試用結束後鬧鐘會暫停、設定保留，其他功能照常免費。之後想恢復，訂閱或買斷即可，鬧鐘會自動排好。</li>
+</ul>
+</details>
+<details>
+<summary>怎麼管理或取消訂閱？</summary>
+<p>在 App 的「設定 › 管理訂閱」，或 iPhone「設定 › 你的名字 › 訂閱 › QuietRise」。取消後，目前週期結束前仍可使用鬧鐘；到期後鬧鐘會暫停，設定保留。</p>
+</details>
+<details>
+<summary>閱讀計畫漏了幾天，怎麼辦？</summary>
+<ul>
+<li>一年讀完聖經、新約 90 天這類計畫不會跳過內容，打開就是上次沒讀的那一天，接著讀就好。想多讀，讀完今天的份後按「再讀下一天」；想重新開始算進度，按「從今天重新算進度」，讀過的都會留著。</li>
+<li>詩篇與箴言月讀、節期計畫照日期走，前面沒讀的日子在「可以補讀的日子」裡。</li>
+</ul>
+</details>
+<details>
+<summary>讀了閱讀計畫，為什麼鬧鐘還在補響？</summary>
+<p>閱讀計畫和當天的靈修是分開的。補響要寫完當天的 QT 才會取消，或到了補響時長才停。「忙碌中的安息」和節期計畫可以打開「用這個計畫作每日靈修經文」，這樣寫完 QT，計畫的那一天也會自動打勾。</p>
+</details>
+<details>
+<summary>為什麼和我的聖經有些字不一樣？</summary>
+<p>本 App 使用公共領域的和合本 1919 原文（取自維基文庫，並修正了少數電子檔的錯字）。「現代標點」是本 App 依原文整理的標點，並非新標點和合本。和教會常用的新標點和合本相比，譯文基本相同，但標點、部分用字、少數人名地名（例如「士班雅」／「西班牙」）與代名詞（1919 原文不分他／她）略有不同。</p>
+<p>想看 1919 年原本的標點，可以在「設定」把標點改成「原版標點」。</p>
+</details>
+<details>
+<summary>怎麼加小工具？</summary>
+<p>主畫面：長按空白處 ›「編輯」›「加入小工具」› 搜尋 QuietRise。鎖定畫面：長按鎖定畫面 ›「自訂」› 選鎖定畫面 › 加入小工具 › QuietRise。有「今日經文」和「連續靈修」兩種，免費。加到鎖定畫面的經文和天數，不解鎖也看得到；裡面不會有你寫的 QT。</p>
+</details>
+<details>
+<summary>小工具顯示「打開 QuietRise 更新」</summary>
+<p>打開一次 App 就會更新。App 一次準備 30 天的經文，超過 30 天沒有打開就會出現這句。剛重開機、還沒解鎖時也可能出現，解鎖後打開 App 即可。</p>
+</details>
+<details>
+<summary>聯絡我們</summary>
+<p><a href="mailto:carylabs.support@gmail.com">carylabs.support@gmail.com</a>（也可以在 App 的「設定 › 聯絡我們」寄信）</p>
+</details>
+<footer><a href="privacy.html">隱私權政策</a> · <a href="terms.html">使用條款</a></footer>
+</section>
+<section lang="zh-Hans" data-lang="zh-Hans">
+<h2>常见问题</h2>
+<p><a href="mailto:carylabs.support@gmail.com">carylabs.support@gmail.com</a></p>
+<details>
+<summary>删掉 App 之后，闹钟还是会响，怎么办？</summary>
+<p>删除 App 后，已排好的闹钟最多会再响 7 次（下一次之后还会有当次的补响），横幅上只显示 <code>com.cary.selah</code>。这是因为 iOS 删除 App 时，不会清掉 App 已经排好的闹钟。想立刻停止，请这样做：</p>
+<ol>
+<li>从 App Store 重新安装 QuietRise，打开一次。</li>
+<li>如果 App 询问能否使用闹钟，请点“允许”；首页或闹钟设置会出现“检测到之前留下的闹钟？”，点“允许并清除”。</li>
+<li>或到“闹钟”页最下方点“清除所有闹钟”。</li>
+</ol>
+<p>清除不需要订阅或买断。之后要删除 App，请先在 App 内关闭闹钟。</p>
+</details>
+<details>
+<summary>很久没打开 App，闹钟会一直响吗？</summary>
+<p>不会。QuietRise 会先排好接下来 7 次闹钟，打开 App、或在响铃时停止闹钟，就会自动补满。很久没打开时，最后 2 次的标题会提醒你“打开 QuietRise，之后的闹钟才会继续”，之后就不再响。</p>
+</details>
+<details>
+<summary>闹钟每分钟一直响，怎么停？</summary>
+<p>这是“补响”：主闹钟响过后，每分钟再提醒一次，默认 5 分钟，没有贪睡。在锁定屏幕滑动停止或按 ✕，只会停这一次。补响会在以下情况停止：</p>
+<ul>
+<li>读完今天的经文、写完 QT（点“开始灵修”会直接进入读经）：当天剩下的补响全部取消。在闹钟响之前就先写完，当天的闹钟也不会响。</li>
+<li>在读经页面点“今天先跳过”。</li>
+<li>到了你设置的补响时长（5–30 分钟，在闹钟设置里修改）。</li>
+</ul>
+</details>
+<details>
+<summary>可以每天设不同的闹钟时间吗？</summary>
+<p>可以。在“闹钟”页上方选“每天不同时间”，每一天都有自己的开关和时间，例如工作日 6:00、周末 7:30，不想响的那天关掉就好。</p>
+<ul>
+<li>点某一天的时间可以调整；“全部设成这个时间”会把它套用到所有打开的日子。</li>
+<li>切回“每天同一时间”时，会问你每天要用哪个时间；各天的时间会保留，之后切回来都还在。</li>
+<li>闹钟页和首页会显示下一次响铃是哪一天、几点。</li>
+<li>“每天”“工作日”“周末”可以一次选好要响的日子；每天不同时间时，它只改哪几天会响，不改各天的时间。</li>
+<li>“铃声”页每个铃声下面有一句说明，点一下就能试听（系统默认的闹钟声由 iPhone 播放，App 里无法试听）。</li>
+</ul>
+</details>
+<details>
+<summary>“今天先跳过”和“恩典日”是什么？</summary>
+<p>今天不方便时，在读经页面点“今天先跳过”，当天剩下的补响就会取消，之后照常提醒。每周（周日到周六）第一次跳过是“恩典日”：连续天数不会中断，也不加一天。同一周第二次跳过，连续天数会重新开始。跳过之后想读，当天随时可以回来；写完 QT 就照常算一天。</p>
+</details>
+<details>
+<summary>QT 一定要写很多字吗？</summary>
+<p>不用。“设置 › QT 最少字数”有三档：轻松（中文 10 字或英文 5 个单词）、标准（30／15）、深入（50／25）。用自己的话写就好，重复的字或照抄经文不会计入。</p>
+</details>
+<details>
+<summary>闹钟没有响</summary>
+<ul>
+<li>请确认闹钟设置里的开关是打开的，时间与重复星期正确。</li>
+<li>请确认 iOS“设置 › QuietRise”允许使用闹钟。</li>
+<li>请不要在主屏幕长按 QuietRise 图标开启“需要面容 ID”：开启后 iOS 不会响 QuietRise 的闹钟。想锁住 App，请用 App 内的“设置 › 隐私”。</li>
+<li>闹钟需要订阅或买断；试用或订阅到期后闹钟会暂停，其他功能照常使用。</li>
+<li>当天已经写完 QT 或点了“今天先跳过”，当天的闹钟不会响。</li>
+<li>闹钟使用 iOS 的 AlarmKit，静音模式与专注模式下也会响。</li>
+</ul>
+</details>
+<details>
+<summary>面容 ID 什么时候会询问？</summary>
+<ul>
+<li>从闹钟点“开始灵修”进入时，一定会先确认是你本人（面容 ID、触控 ID 或 iPhone 密码），避免手机锁着时别人看到 QT 笔记。</li>
+<li>在“设置 › 隐私”打开“打开 App 时需要面容 ID”后，每次打开 App、或离开超过 10 秒再回来时也会询问。这个开关不影响闹钟。</li>
+<li>面容 ID 由 iOS 比对，App 只知道通过或没通过。</li>
+</ul>
+</details>
+<details>
+<summary>我的 QT 笔记会不见吗？怎么备份？</summary>
+<ul>
+<li>QT 笔记只存在你的 iPhone 里，我们看不到。开启 iCloud 备份时，会随手机备份一起备份。</li>
+<li>可以在“设置 › QT 笔记备份”导出纯文本或 PDF，自己存到“文件”或发给自己。</li>
+<li><strong>删除 App 会一起删掉 QT 笔记</strong>，删除前请先导出。</li>
+</ul>
+</details>
+<details>
+<summary>哪些功能要付费？</summary>
+<p>只有灵修闹钟需要订阅或买断。读经、整本圣经、阅读计划、写 QT 与 QT 笔记、小组件永远免费。</p>
+</details>
+<details>
+<summary>怎么免费写 QT 和 QT 笔记？</summary>
+<p>写 QT 和 QT 笔记完全免费，不需要订阅或买断，也不用打开闹钟：</p>
+<ol>
+<li>在首页按“开始灵修”，或在“QT 笔记”页按“写今天的 QT”。</li>
+<li>读完今天的经文，按“下一步”。</li>
+<li>写下你的 QT，按“完成”，就会存进“QT 笔记”。</li>
+</ol>
+</details>
+<details>
+<summary>年费和买断差在哪？</summary>
+<p>两种解锁的内容一样，选一种就好：</p>
+<ul>
+<li><strong>年费订阅</strong>：新用户可免费试用 7 天，之后每年自动续订，可随时取消。</li>
+<li><strong>买断</strong>：付一次，一直可用，不会续订，也没有免费试用。不适用家人共享；换手机后在购买页点“恢复购买”。</li>
+</ul>
+<p>价格以 App 内显示为准。</p>
+</details>
+<details>
+<summary>已经订了年费，又买断，怎么办？</summary>
+<p>买断后闹钟会一直可用，但<strong>年费不会自动取消</strong>，App 也不能代你取消。请在 App 的“设置 › 管理订阅”，或 iPhone“设置 › 你的名字 › 订阅 › QuietRise”取消，以免重复扣款。</p>
+</details>
+<details>
+<summary>试用结束后会怎样？</summary>
+<ul>
+<li>没有取消：试用结束后自动开始年费，闹钟照常使用。</li>
+<li>试用结束前至少 24 小时取消：不会收费。试用结束后闹钟会暂停、设置保留，其他功能照常免费。之后想恢复，订阅或买断即可，闹钟会自动排好。</li>
+</ul>
+</details>
+<details>
+<summary>怎么管理或取消订阅？</summary>
+<p>在 App 的“设置 › 管理订阅”，或 iPhone“设置 › 你的名字 › 订阅 › QuietRise”。取消后，当前周期结束前仍可使用闹钟；到期后闹钟会暂停，设置保留。</p>
+</details>
+<details>
+<summary>阅读计划漏了几天，怎么办？</summary>
+<ul>
+<li>一年读完圣经、新约 90 天这类计划不会跳过内容，打开就是上次没读的那一天，接着读就好。想多读，读完今天的份后点“再读下一天”；想重新开始算进度，点“从今天重新算进度”，读过的都会留着。</li>
+<li>诗篇与箴言月读、节期计划按日期走，前面没读的日子在“可以补读的日子”里。</li>
+</ul>
+</details>
+<details>
+<summary>读了阅读计划，为什么闹钟还在补响？</summary>
+<p>阅读计划和当天的灵修是分开的。补响要写完当天的 QT 才会取消，或到了补响时长才停。“忙碌中的安息”和节期计划可以打开“用这个计划作每日灵修经文”，这样写完 QT，计划的那一天也会自动打勾。</p>
+</details>
+<details>
+<summary>为什么和我的圣经有些字不一样？</summary>
+<p>本 App 使用公共领域的和合本 1919 原文（取自维基文库，并修正了少数电子文件的错字）。“现代标点”是本 App 依原文整理的标点，并非新标点和合本。和教会常用的新标点和合本相比，译文基本相同，但标点、部分用字、少数人名地名（例如“士班雅”／“西班牙”）与代词（1919 原文不分他／她）略有不同。</p>
+<p>想看 1919 年原本的标点，可以在“设置”把标点改成“原版标点”。</p>
+</details>
+<details>
+<summary>怎么添加小组件？</summary>
+<p>主屏幕：长按空白处 ›“编辑”›“添加小组件”› 搜索 QuietRise。锁定屏幕：长按锁定屏幕 ›“自定”› 选锁定屏幕 › 添加小组件 › QuietRise。有“今日经文”和“连续灵修”两种，免费。添加到锁定屏幕的经文和天数，不解锁也看得到；里面不会有你写的 QT。</p>
+</details>
+<details>
+<summary>小组件显示“打开 QuietRise 更新”</summary>
+<p>打开一次 App 就会更新。App 一次准备 30 天的经文，超过 30 天没有打开就会出现这句。刚重新启动、还没解锁时也可能出现，解锁后打开 App 即可。</p>
+</details>
+<details>
+<summary>联系我们</summary>
+<p><a href="mailto:carylabs.support@gmail.com">carylabs.support@gmail.com</a>（也可以在 App 的“设置 › 联系我们”发邮件）</p>
+</details>
+<footer><a href="privacy.html">隐私政策</a> · <a href="terms.html">使用条款</a></footer>
+</section>
+<section lang="en" data-lang="en">
+<h2>Support &amp; FAQ</h2>
+<p><a href="mailto:carylabs.support@gmail.com">carylabs.support@gmail.com</a></p>
+<details>
+<summary>I deleted the app, but the alarm still rings. What can I do?</summary>
+<p>After the app is deleted, alarms already scheduled can still ring, up to 7 more times (the next one still with its follow-ups), showing only <code>com.cary.selah</code> on the banner. iOS doesn't remove an app's scheduled alarms when the app is deleted. To stop them right away:</p>
+<ol>
+<li>Reinstall QuietRise from the App Store and open it once.</li>
+<li>If the app asks to use alarms, tap Allow. If Home or the alarm settings show "Alarms left from before?", tap "Allow and Clear".</li>
+<li>Or tap "Clear All Alarms" at the bottom of the Alarm page.</li>
+</ol>
+<p>Clearing doesn't need a purchase. Before you delete the app again, turn the alarm off in the app.</p>
+</details>
+<details>
+<summary>Will the alarm keep ringing if I don't open the app for a long time?</summary>
+<p>No. QuietRise schedules your next 7 alarms and tops them up when you open the app or stop a ring. If you haven't for a while, the last 2 are titled "Open QuietRise to keep your alarms going"; after that it stops ringing.</p>
+</details>
+<details>
+<summary>The alarm keeps ringing every minute. How do I stop it?</summary>
+<p>These are follow-up alarms: after the alarm, it reminds you once a minute, for 5 minutes by default, with no snooze. Sliding to stop on the Lock Screen or tapping ✕ stops only that ring. The follow-ups stop when:</p>
+<ul>
+<li>You read today's passage and write your QT ("Start devotion" takes you straight to the reading): the rest of the day's follow-ups are cancelled. If you write it before the alarm, that day's alarm doesn't ring at all.</li>
+<li>You tap "Skip today" on the reading screen.</li>
+<li>The follow-up time you set (5–30 minutes, in the alarm settings) is over.</li>
+</ul>
+</details>
+<details>
+<summary>Can I set a different alarm time for each day?</summary>
+<p>Yes. At the top of the Alarm page, choose "Different time each day". Each day then has its own switch and time, for example 6:00 on weekdays and 7:30 at weekends; turn off the days you don't want.</p>
+<ul>
+<li>Tap a day's time to change it. "Set All to This Time" gives that time to every day that is on.</li>
+<li>When you switch back to "Same time every day", you're asked which time to use. Each day's own time is kept for when you switch back.</li>
+<li>The Alarm page and Home show which day and time the alarm rings next.</li>
+<li>"Every Day", "Weekdays" and "Weekends" choose the days in one tap. With a different time each day, they change only which days ring, not their times.</li>
+<li>On the Sound page each sound has a line on how it sounds; tap one to hear it (the system default is played by your iPhone and can't be previewed in the app).</li>
+</ul>
+</details>
+<details>
+<summary>What are "Skip today" and a "grace day"?</summary>
+<p>If today isn't a good day, tap "Skip today" on the reading screen: the rest of today's follow-ups are cancelled, and the alarm goes on as usual after today. The first skip of each week (Sunday to Saturday) is a grace day: your streak stays as it is and doesn't grow. With a second skip in the same week the streak starts again. You can still come back any time that day; once you write your QT, the day counts as usual.</p>
+</details>
+<details>
+<summary>Do I have to write a lot?</summary>
+<p>No. Settings › Minimum QT length has three choices: Light (5 English words or 10 Chinese characters), Standard (15 or 30) and Deep (25 or 50). Write in your own words; repeated characters or copied verses don't count.</p>
+</details>
+<details>
+<summary>My alarm didn't ring</summary>
+<ul>
+<li>Check that the alarm is on and the time and repeat days are right.</li>
+<li>Check that alarms are allowed in iOS Settings › QuietRise.</li>
+<li>Don't touch and hold the QuietRise icon to turn on "Require Face ID": with it on, iOS doesn't ring QuietRise's alarms. To lock the app, use Settings › Privacy inside the app.</li>
+<li>The alarm needs a subscription or the one-time purchase; when a trial or subscription ends, the alarm pauses and everything else keeps working.</li>
+<li>If you have already written today's QT or tapped "Skip today", today's alarm doesn't ring.</li>
+<li>The alarm uses iOS AlarmKit, so it rings in silent mode and in Focus.</li>
+</ul>
+</details>
+<details>
+<summary>When does the app ask for Face ID?</summary>
+<ul>
+<li>When you tap "Start devotion" on an alarm, it always checks it's you first (Face ID, Touch ID or your iPhone passcode), so nobody can read your journal while your iPhone is locked.</li>
+<li>With "Require Face ID to Open" on (Settings › Privacy), it also asks every time the app opens, or when you come back after more than 10 seconds away. This doesn't affect the alarm.</li>
+<li>iOS does the Face ID check; the app only learns whether it passed.</li>
+</ul>
+</details>
+<details>
+<summary>Will my journal be lost? How do I back it up?</summary>
+<ul>
+<li>Your journal stays on your iPhone; we can't see it. With iCloud Backup on, it's backed up with your iPhone.</li>
+<li>Settings › Journal Backup exports it as plain text or PDF, to save in Files or send to yourself.</li>
+<li><strong>Deleting the app deletes the journal too.</strong> Export it first.</li>
+</ul>
+</details>
+<details>
+<summary>What is paid?</summary>
+<p>Only the quiet time alarm, with a subscription or a one-time purchase. Daily reading, the whole Bible, the reading plans, the journal and the widgets are always free.</p>
+</details>
+<details>
+<summary>How do I write my QT and journal for free?</summary>
+<p>Writing your QT and keeping the journal are free. You don't need a subscription, the one-time purchase or the alarm:</p>
+<ol>
+<li>Tap "Start devotion" on Home, or "Write today's QT" on the Journal page.</li>
+<li>Read today's passage and tap "Next".</li>
+<li>Write your QT and tap "Done". It's saved in the Journal.</li>
+</ol>
+</details>
+<details>
+<summary>What is the difference between the yearly subscription and the one-time purchase?</summary>
+<p>Both unlock the same thing, so choose one:</p>
+<ul>
+<li><strong>Yearly subscription</strong>: 7 days free for new subscribers, then it renews every year. Cancel any time.</li>
+<li><strong>One-time purchase</strong>: pay once and keep it. Nothing renews, and there is no free trial. Family Sharing doesn't apply; on a new iPhone, tap "Restore Purchases" on the purchase screen.</li>
+</ul>
+<p>The prices are shown in the app.</p>
+</details>
+<details>
+<summary>I have the yearly subscription and then bought it once. What now?</summary>
+<p>The alarm stays unlocked for good, but <strong>the yearly subscription isn't cancelled automatically</strong>, and the app can't cancel it for you. Cancel it in the app under Settings › Manage Subscription, or in iPhone Settings › your name › Subscriptions › QuietRise, so you aren't charged twice.</p>
+</details>
+<details>
+<summary>What happens after the free trial?</summary>
+<ul>
+<li>If you don't cancel, the yearly subscription begins and the alarm goes on.</li>
+<li>If you cancel at least 24 hours before the trial ends, you aren't charged. The alarm then pauses and keeps its settings; everything else stays free. Subscribe or buy it once later, and the alarm is scheduled again by itself.</li>
+</ul>
+</details>
+<details>
+<summary>How do I manage or cancel my subscription?</summary>
+<p>In the app, Settings › Manage Subscription, or iPhone Settings › your name › Subscriptions › QuietRise. After cancelling, the alarm works until the end of the current period; then it pauses and keeps its settings.</p>
+</details>
+<details>
+<summary>I missed some days of a reading plan. What now?</summary>
+<ul>
+<li>Plans such as Bible in a Year and New Testament in 90 Days skip nothing: they open at the first day you haven't read, so just go on. To read more, tap "Read the Next Day" after today's part. "Count From Today Again" starts the schedule from today and keeps everything you read.</li>
+<li>Psalms and Proverbs Monthly and the seasonal plans follow the date; earlier days are under "Days you can still read".</li>
+</ul>
+</details>
+<details>
+<summary>I read my plan. Why does the alarm still ring every minute?</summary>
+<p>Reading plans are separate from the day's devotion. The follow-ups stop when you write the day's QT, or when the follow-up time is over. "Rest in Busy Days" and the seasonal plans have "Use as the Daily Devotion": then your QT also ticks that day of the plan.</p>
+</details>
+<details>
+<summary>Why are some words different from my Chinese Bible?</summary>
+<p>This app uses the original 1919 Chinese Union Version, in the public domain (from Wikisource, with a few typing errors of the electronic text corrected). “Modern punctuation” was prepared by this app from that text; it is not the CUV New Punctuation edition. Compared with that edition, which many churches use, the translation is essentially the same, but the punctuation, some characters, a few names (such as 士班雅 / 西班牙 for Spain) and the pronouns (the 1919 text has one character for “he” and “she”) differ slightly.</p>
+<p>To see the punctuation printed in 1919, choose the original punctuation in Settings.</p>
+</details>
+<details>
+<summary>How do I add a widget?</summary>
+<p>Home Screen: touch and hold an empty area › Edit › Add Widget › search for QuietRise. Lock Screen: touch and hold it › Customize › Lock Screen › add a widget › QuietRise. There are two, "Today's Passage" and "Devotion Streak"; both are free. On the Lock Screen the passage and the number of days can be seen without unlocking; your QT is never shown.</p>
+</details>
+<details>
+<summary>A widget says "Open QuietRise to update"</summary>
+<p>Open the app once. It prepares 30 days of passages at a time, so this appears when the app hasn't been opened for longer. It can also appear right after a restart, before the iPhone has been unlocked.</p>
+</details>
+<details>
+<summary>Contact</summary>
+<p><a href="mailto:carylabs.support@gmail.com">carylabs.support@gmail.com</a> (or Settings › Contact Us in the app)</p>
+</details>
+<footer><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a></footer>
+</section>
+<script>
+  // Only switches the language. Without JavaScript all three are shown, one after the other.
+  const show = code => {
+    document.querySelectorAll("section").forEach(s => s.hidden = s.dataset.lang !== code);
+    document.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.lang === code));
+    document.documentElement.lang = code;
+  };
+  document.querySelectorAll("button").forEach(b => b.onclick = () => show(b.dataset.lang));
+  const wanted = (navigator.language || "").toLowerCase();
+  show(!wanted.startsWith("zh") ? "en" : /hans|cn|sg|my/.test(wanted) ? "zh-Hans" : "zh-Hant");
+  document.querySelector("nav").hidden = false;
+</script>
+</body>
+</html>
